@@ -33,8 +33,6 @@ pip install numpy scipy matplotlib
 python hh.py && python rk4_vs_euler.py && python fi_curve.py && python izhikevich.py && python network.py
 ```
 
-Code was developed with AI assistance (Claude Code) and checked against sanity tests (stable rest potential, spike peak around +30 to +40 mV, Euler/RK4 convergence at small dt, network rate of a few Hz).
-
 ## References
 
 - Hodgkin and Huxley (1952), *J. Physiology*.
