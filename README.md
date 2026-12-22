@@ -32,7 +32,7 @@ HH is a single compartment. The Izhikevich reset replaces the real downstroke, s
 pip install numpy scipy matplotlib
 python hh.py && python rk4_vs_euler.py && python fi_curve.py && python izhikevich.py && python network.py
 ```
-
+Code was developed with AI assistance, read the mentioned papers below.
 ## References
 
 - Hodgkin and Huxley (1952), *J. Physiology*.
